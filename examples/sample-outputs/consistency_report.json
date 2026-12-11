@@ -1,0 +1,58 @@
+{
+  "verdict": "PASS",
+  "checks": [
+    {
+      "check": "row_arithmetic",
+      "status": "PASS",
+      "detail": "in=14 out=12 quarantined=2"
+    },
+    {
+      "check": "quality_report_missing_recount",
+      "status": "PASS",
+      "detail": "all field missing counts recount exactly"
+    },
+    {
+      "check": "quality_report_rows",
+      "status": "PASS",
+      "detail": "report=14 input=14"
+    },
+    {
+      "check": "no_sentinel_survives",
+      "status": "PASS",
+      "detail": "no missing sentinel in cleaned output"
+    },
+    {
+      "check": "blanks_classified",
+      "status": "PASS",
+      "detail": "every blank in a ruled field has a missing class"
+    },
+    {
+      "check": "key_unique_in_output",
+      "status": "PASS",
+      "detail": "key ['sample_id'] unique across 12 output rows"
+    },
+    {
+      "check": "quarantine_reasons",
+      "status": "PASS",
+      "detail": "2 quarantined rows, all with reasons"
+    },
+    {
+      "check": "change_log_counts_match_summary",
+      "status": "PASS",
+      "detail": "log={'category_map': 1, 'date_normalize': 4, 'dedup_exact_duplicate': 1, 'dedup_key_conflict': 1, 'encoding_repair': 1, 'missing_classify': 11, 'numeric_clean': 20, 'numeric_unparseable': 1, 'outlier_flag': 3, 'text_normalize': 5} summary={'category_map': 1, 'date_normalize': 4, 'dedup_exact_duplicate': 1, 'dedup_key_conflict': 1, 'encoding_repair': 1, 'missing_classify': 11, 'numeric_clean': 20, 'numeric_unparseable': 1, 'outlier_flag': 3, 'text_normalize': 5}"
+    },
+    {
+      "check": "unit_conversions_reversible",
+      "status": "PASS",
+      "detail": "3 conversion mappings, all with non-zero factor (original = cleaned / factor)"
+    },
+    {
+      "check": "missing_reconciliation",
+      "status": "PASS",
+      "detail": "missing_before = missing_after + quarantined blanks (+imputed) per field"
+    }
+  ],
+  "rows_in": 14,
+  "rows_out": 12,
+  "rows_quarantined": 2
+}

@@ -1,0 +1,128 @@
+{
+  "input": {
+    "path": "examples/sample2-input.csv",
+    "bytes": 150,
+    "encoding": "utf-8-sig",
+    "delimiter": ",",
+    "decode_faults": [],
+    "ragged_rows": 0,
+    "n_rows": 5,
+    "n_cols": 5
+  },
+  "key_fields": [
+    "id"
+  ],
+  "n_rows": 5,
+  "n_cols": 5,
+  "fields": {
+    "id": {
+      "declared_type": null,
+      "inferred_type": "categorical",
+      "unit_declared": null,
+      "n": 5,
+      "n_present": 4,
+      "n_missing": 1,
+      "missing_rate": 0.2,
+      "missing_by_class": {
+        "entry_missing": 1
+      },
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 5
+    },
+    "conc": {
+      "declared_type": null,
+      "inferred_type": "categorical",
+      "unit_declared": null,
+      "n": 5,
+      "n_present": 4,
+      "n_missing": 1,
+      "missing_rate": 0.2,
+      "missing_by_class": {
+        "invalid_sentinel": 1
+      },
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 5,
+      "numeric": {
+        "n": 3,
+        "min": 3.3,
+        "q1": 4.25,
+        "median": 5.2,
+        "q3": 6.15,
+        "max": 7.1,
+        "iqr": 1.9000000000000004,
+        "mad": 1.8999999999999995,
+        "mean": 5.2
+      },
+      "n_numeric_parseable": 3,
+      "n_unparseable_nonmissing": 1,
+      "unparseable_examples": [
+        {
+          "row": 4,
+          "raw": "abc",
+          "kind": "text"
+        }
+      ],
+      "distribution_note": "n=3 numeric values: too few for IQR/MAD outlier diagnosis; use physical/QC bounds only"
+    },
+    "conc_unit": {
+      "declared_type": null,
+      "inferred_type": "categorical",
+      "unit_declared": null,
+      "n": 5,
+      "n_present": 5,
+      "n_missing": 0,
+      "missing_rate": 0.0,
+      "missing_by_class": {},
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 2
+    },
+    "note": {
+      "declared_type": null,
+      "inferred_type": "categorical",
+      "unit_declared": null,
+      "n": 5,
+      "n_present": 5,
+      "n_missing": 0,
+      "missing_rate": 0.0,
+      "missing_by_class": {},
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 5
+    },
+    "empty_col": {
+      "declared_type": null,
+      "inferred_type": "unknown(all-missing)",
+      "unit_declared": null,
+      "n": 5,
+      "n_present": 0,
+      "n_missing": 5,
+      "missing_rate": 1.0,
+      "missing_by_class": {
+        "entry_missing": 5
+      },
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 1
+    }
+  },
+  "duplicate_groups": [],
+  "encoding_faults": [],
+  "warnings": [
+    "ALL-MISSING COLUMN: empty_col"
+  ],
+  "n_duplicate_groups": 0,
+  "n_rows_in_duplicate_groups": 0
+}

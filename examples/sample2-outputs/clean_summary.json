@@ -1,0 +1,43 @@
+{
+  "input": {
+    "path": "examples/sample2-input.csv",
+    "bytes": 150,
+    "encoding": "utf-8-sig",
+    "delimiter": ",",
+    "decode_faults": [],
+    "ragged_rows": 0,
+    "n_rows": 5,
+    "n_cols": 5
+  },
+  "rows_in": 5,
+  "rows_out": 5,
+  "rows_quarantined": 0,
+  "row_arithmetic_ok": true,
+  "key_fields": [
+    "id"
+  ],
+  "output_columns": [
+    "id",
+    "conc",
+    "conc_unit",
+    "note",
+    "empty_col",
+    "id__missing_class",
+    "id__qc",
+    "conc__missing_class",
+    "conc__qc",
+    "empty_col__missing_class"
+  ],
+  "change_counts": {
+    "rule:missing_classify": 7,
+    "rule:numeric_unparseable": 1,
+    "rule:unit_unknown": 1
+  },
+  "n_change_log_entries": 9,
+  "warnings": [
+    "conc: n=3 numeric values <8, distribution outlier diagnosis skipped (physical/QC bounds only)",
+    "conc: impute rule present but imputation_authorized_by_workorder is not true -> NOT imputed (missing/invalid values are never filled without an explicit workorder instruction)",
+    "row 3: key entirely missing; kept, flagged KEY_MISSING, not deduplicated"
+  ],
+  "imputation_authorized_by_workorder": false
+}

@@ -1,0 +1,49 @@
+row_id,field,rule,original,cleaned,reason
+1,cd_value,numeric_clean,12,0.012,unit μg/L->mg/L x0.001
+1,cd_unit,text_normalize,µg/L,μg/L,fullwidth/whitespace normalization
+1,recovery_pct,numeric_clean,98.2%,98.2,thousands separator removed; percent sign; value kept as percent-points
+2,pb_mg_l,missing_classify,ND,,"classified not_detected; left blank, not imputed"
+2,cd_value,missing_classify,<0.05,,"classified below_detection_limit(<0.05); left blank, not imputed"
+2,recovery_pct,missing_classify,,,"classified entry_missing; left blank, not imputed"
+2,measured_on,date_normalize,2026/01/05,2026-01-05,"parsed as %Y/%m/%d, output ISO"
+3,pb_mg_l,numeric_clean,0.0012 g/L,1.2,unit g/L->mg/L x1000.0
+3,cd_unit,encoding_repair,Î¼g/mL,µg/mL,mojibake 'Î¼g'->'µg'
+3,cd_unit,text_normalize,µg/mL,μg/mL,fullwidth/whitespace normalization
+3,recovery_pct,numeric_clean,101.4%,101.4,thousands separator removed; percent sign; value kept as percent-points
+4,sample_id,text_normalize, S-001 ,S-001,fullwidth/whitespace normalization
+4,cd_value,numeric_clean,12,0.012,unit μg/L->mg/L x0.001
+4,cd_unit,text_normalize,µg/L,μg/L,fullwidth/whitespace normalization
+4,recovery_pct,numeric_clean,98.2%,98.2,thousands separator removed; percent sign; value kept as percent-points
+5,pb_mg_l,missing_classify,ND,,"classified not_detected; left blank, not imputed"
+5,cd_value,missing_classify,<0.05,,"classified below_detection_limit(<0.05); left blank, not imputed"
+5,recovery_pct,missing_classify,,,"classified entry_missing; left blank, not imputed"
+5,measured_on,date_normalize,2026/01/05,2026-01-05,"parsed as %Y/%m/%d, output ISO"
+6,cd_value,numeric_clean,1.10,1.1,numeric formatting
+6,recovery_pct,numeric_clean,97.0%,97,thousands separator removed; percent sign; value kept as percent-points
+7,pb_mg_l,missing_classify,-999,,"classified invalid_sentinel; left blank, not imputed"
+7,cd_value,missing_classify,,,"classified entry_missing; left blank, not imputed"
+7,ph,missing_classify,—,,"classified not_measured; left blank, not imputed"
+7,recovery_pct,numeric_clean,95.5%,95.5,thousands separator removed; percent sign; value kept as percent-points
+8,ph,numeric_clean,7.0,7,numeric formatting
+8,recovery_pct,numeric_clean,100%,100,thousands separator removed; percent sign; value kept as percent-points
+9,group,category_map,treatment a,Treatment A,dictionary category mapping
+9,pb_mg_l,text_normalize,０.５６,0.56,fullwidth/whitespace normalization
+9,recovery_pct,numeric_clean,99.1%,99.1,thousands separator removed; percent sign; value kept as percent-points
+9,measured_on,date_normalize,46027,2026-01-05,"parsed as excel_serial, output ISO"
+10,pb_mg_l,numeric_clean,0.87±0.04,0.87,mean±sd aggregate; sd preserved separately; sd split to pb_mg_l__sd
+10,recovery_pct,numeric_clean,98.8%,98.8,thousands separator removed; percent sign; value kept as percent-points
+10,measured_on,date_normalize,05/01/2026,2026-01-05,"parsed as %d/%m/%Y, output ISO"
+11,pb_mg_l,numeric_unparseable,0.3-0.5,0.3-0.5,"range value; not collapsed to a point; kept verbatim, flagged, not guessed"
+11,recovery_pct,numeric_clean,97.7%,97.7,thousands separator removed; percent sign; value kept as percent-points
+12,pb_mg_l,numeric_clean,42.0,42,numeric formatting
+12,recovery_pct,numeric_clean,96.9%,96.9,thousands separator removed; percent sign; value kept as percent-points
+13,cd_value,numeric_clean,2.3,2300,unit g/L->mg/L x1000.0
+13,recovery_pct,numeric_clean,98.0%,98,thousands separator removed; percent sign; value kept as percent-points
+14,pb_mg_l,missing_classify,未检出,,"classified not_detected; left blank, not imputed"
+14,cd_value,missing_classify,未测,,"classified not_measured; left blank, not imputed"
+14,recovery_pct,numeric_clean,98.4%,98.4,thousands separator removed; percent sign; value kept as percent-points
+12,pb_mg_l,outlier_flag,42,42,"IQR_FENCE[-0.255,1.545] MAD_z=199.65; value retained, flagged for review"
+13,cd_value,outlier_flag,2300,2300,"OUT_OF_PHYSICAL_BOUND[0,100]; UNIT_SUSPECT(x0.001 would be in bounds; not auto-converted, needs unit evidence); IQR_FENCE[-0.91875,1.99525] MAD_z=5852.25; value retained, flagged for review"
+6,ph,outlier_flag,1520,1520,"OUT_OF_PHYSICAL_BOUND[0,14]; UNIT_SUSPECT(x0.001 would be in bounds; not auto-converted, needs unit evidence); IQR_FENCE[6.725,7.725] MAD_z=6802.56; value retained, flagged for review"
+4,sample_id,dedup_exact_duplicate,{'sample_id': 's-001'},,exact_duplicate: key={'sample_id': 's-001'} kept row 1 (keep=most_complete); differing fields: none
+5,sample_id,dedup_key_conflict,{'sample_id': 's-002'},,key_conflict: key={'sample_id': 's-002'} kept row 2 (keep=most_complete); differing fields: ['ph']

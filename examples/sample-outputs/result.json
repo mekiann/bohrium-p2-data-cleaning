@@ -1,0 +1,58 @@
+{
+  "case_id": null,
+  "status": "completed",
+  "task": "research data cleaning (workorder + dictionary driven)",
+  "sources": {
+    "input_file": "examples/sample-input.csv",
+    "input_encoding": "utf-8-sig",
+    "artifacts_present": {
+      "cleaned.csv": true,
+      "quality_report.json": true,
+      "quality_report.md": true,
+      "change_log.csv": true,
+      "quarantine.csv": true,
+      "mapping_table.json": true,
+      "clean_summary.json": true,
+      "consistency_report.json": true
+    }
+  },
+  "metrics": {
+    "rows_in": 14,
+    "rows_out": 12,
+    "rows_quarantined": 2,
+    "change_log_entries": 48,
+    "change_counts": {
+      "rule:category_map": 1,
+      "rule:date_normalize": 4,
+      "rule:dedup_exact_duplicate": 1,
+      "rule:dedup_key_conflict": 1,
+      "rule:encoding_repair": 1,
+      "rule:missing_classify": 11,
+      "rule:numeric_clean": 20,
+      "rule:numeric_unparseable": 1,
+      "rule:outlier_flag": 3,
+      "rule:text_normalize": 5
+    },
+    "duplicate_groups_before": 2,
+    "consistency_verdict": "PASS",
+    "unit_conversions_applied": 3,
+    "imputation_authorized_by_workorder": false
+  },
+  "uncertainty": [
+    "EXAMPLE run on author-made sample data; not an official case."
+  ],
+  "limitations": [
+    "Missing/invalid source values are classified and left blank, never imputed, unless the workorder explicitly ordered imputation.",
+    "Aggregate-table values are cleaned as transcribed; no population statistics are inferred from them."
+  ],
+  "outputs": [
+    "cleaned.csv",
+    "quality_report.json",
+    "quality_report.md",
+    "change_log.csv",
+    "quarantine.csv",
+    "mapping_table.json",
+    "clean_summary.json",
+    "consistency_report.json"
+  ]
+}

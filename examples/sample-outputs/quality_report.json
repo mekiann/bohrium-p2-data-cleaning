@@ -1,0 +1,325 @@
+{
+  "input": {
+    "path": "examples/sample-input.csv",
+    "bytes": 809,
+    "encoding": "utf-8-sig",
+    "delimiter": ",",
+    "decode_faults": [],
+    "ragged_rows": 0,
+    "n_rows": 14,
+    "n_cols": 8
+  },
+  "key_fields": [
+    "sample_id"
+  ],
+  "n_rows": 14,
+  "n_cols": 8,
+  "fields": {
+    "sample_id": {
+      "declared_type": "id",
+      "inferred_type": "id",
+      "unit_declared": null,
+      "n": 14,
+      "n_present": 14,
+      "n_missing": 0,
+      "missing_rate": 0.0,
+      "missing_by_class": {},
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 12
+    },
+    "group": {
+      "declared_type": "categorical",
+      "inferred_type": "categorical",
+      "unit_declared": null,
+      "n": 14,
+      "n_present": 14,
+      "n_missing": 0,
+      "missing_rate": 0.0,
+      "missing_by_class": {},
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 3
+    },
+    "pb_mg_l": {
+      "declared_type": "numeric",
+      "inferred_type": "numeric",
+      "unit_declared": "mg/L",
+      "n": 14,
+      "n_present": 10,
+      "n_missing": 4,
+      "missing_rate": 0.285714,
+      "missing_by_class": {
+        "invalid_sentinel": 1,
+        "not_detected": 3
+      },
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {
+        "g/L": 1
+      },
+      "cells_needing_text_normalization": 1,
+      "encoding_faults": {},
+      "distinct_values": 12,
+      "numeric": {
+        "n": 9,
+        "min": 0.0,
+        "q1": 0.42,
+        "median": 0.51,
+        "q3": 0.67,
+        "max": 42.0,
+        "iqr": 0.25000000000000006,
+        "mad": 0.16000000000000003,
+        "mean": 5.050133333333333
+      },
+      "n_numeric_parseable": 9,
+      "n_unparseable_nonmissing": 1,
+      "unparseable_examples": [
+        {
+          "row": 11,
+          "raw": "0.3-0.5",
+          "kind": "range"
+        }
+      ],
+      "physical_bounds": [
+        0,
+        100
+      ],
+      "n_outside_physical_bounds": 0,
+      "outside_physical_examples": [],
+      "iqr_fences": [
+        0.04499999999999987,
+        1.0450000000000002
+      ],
+      "n_outside_iqr_fence": 3
+    },
+    "cd_value": {
+      "declared_type": "numeric",
+      "inferred_type": "numeric",
+      "unit_declared": "see cd_unit",
+      "n": 14,
+      "n_present": 10,
+      "n_missing": 4,
+      "missing_rate": 0.285714,
+      "missing_by_class": {
+        "below_detection_limit": 2,
+        "entry_missing": 1,
+        "not_measured": 1
+      },
+      "detection_limits_seen": [
+        0.05
+      ],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 12,
+      "numeric": {
+        "n": 10,
+        "min": 0.0,
+        "q1": 0.7275,
+        "median": 0.885,
+        "q3": 2.0,
+        "max": 12.0,
+        "iqr": 1.2725,
+        "mad": 0.22000000000000003,
+        "mean": 3.132
+      },
+      "n_numeric_parseable": 10,
+      "n_unparseable_nonmissing": 0,
+      "unparseable_examples": [],
+      "physical_bounds": [
+        0,
+        100
+      ],
+      "n_outside_physical_bounds": 0,
+      "outside_physical_examples": [],
+      "iqr_fences": [
+        -1.18125,
+        3.90875
+      ],
+      "n_outside_iqr_fence": 2
+    },
+    "cd_unit": {
+      "declared_type": "categorical",
+      "inferred_type": "categorical",
+      "unit_declared": null,
+      "n": 14,
+      "n_present": 14,
+      "n_missing": 0,
+      "missing_rate": 0.0,
+      "missing_by_class": {},
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 3,
+      "encoding_faults": {
+        "mojibake 'Î¼g'->'µg'": 1
+      },
+      "distinct_values": 4
+    },
+    "ph": {
+      "declared_type": "numeric",
+      "inferred_type": "numeric",
+      "unit_declared": "-",
+      "n": 14,
+      "n_present": 13,
+      "n_missing": 1,
+      "missing_rate": 0.071429,
+      "missing_by_class": {
+        "not_measured": 1
+      },
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 13,
+      "numeric": {
+        "n": 13,
+        "min": 6.9,
+        "q1": 7.1,
+        "median": 7.2,
+        "q3": 7.35,
+        "max": 1520.0,
+        "iqr": 0.25,
+        "mad": 0.14999999999999947,
+        "mean": 123.5923076923077
+      },
+      "n_numeric_parseable": 13,
+      "n_unparseable_nonmissing": 0,
+      "unparseable_examples": [],
+      "physical_bounds": [
+        0,
+        14
+      ],
+      "n_outside_physical_bounds": 1,
+      "outside_physical_examples": [
+        1520.0
+      ],
+      "iqr_fences": [
+        6.725,
+        7.725
+      ],
+      "n_outside_iqr_fence": 2
+    },
+    "recovery_pct": {
+      "declared_type": "numeric",
+      "inferred_type": "numeric",
+      "unit_declared": "%",
+      "n": 14,
+      "n_present": 12,
+      "n_missing": 2,
+      "missing_rate": 0.142857,
+      "missing_by_class": {
+        "entry_missing": 2
+      },
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {},
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 12,
+      "numeric": {
+        "n": 12,
+        "min": 95.5,
+        "q1": 97.525,
+        "median": 98.2,
+        "q3": 98.875,
+        "max": 101.4,
+        "iqr": 1.3499999999999943,
+        "mad": 0.7499999999999929,
+        "mean": 98.26666666666667
+      },
+      "n_numeric_parseable": 12,
+      "n_unparseable_nonmissing": 0,
+      "unparseable_examples": [],
+      "physical_bounds": [
+        0,
+        120
+      ],
+      "n_outside_physical_bounds": 0,
+      "outside_physical_examples": [],
+      "iqr_fences": [
+        95.50000000000001,
+        100.89999999999999
+      ],
+      "n_outside_iqr_fence": 2
+    },
+    "measured_on": {
+      "declared_type": "date",
+      "inferred_type": "date",
+      "unit_declared": null,
+      "n": 14,
+      "n_present": 14,
+      "n_missing": 0,
+      "missing_rate": 0.0,
+      "missing_by_class": {},
+      "detection_limits_seen": [],
+      "unit_suffixes_seen": {
+        "-01-05": 2,
+        "/01/05": 2,
+        "-01-06": 1,
+        "-01-07": 2,
+        "-01-08": 1,
+        "/01/2026": 1,
+        "-01-09": 2,
+        "-01-10": 2
+      },
+      "cells_needing_text_normalization": 0,
+      "encoding_faults": {},
+      "distinct_values": 9,
+      "numeric": {
+        "n": 14,
+        "min": 5.0,
+        "q1": 2026.0,
+        "median": 2026.0,
+        "q3": 2026.0,
+        "max": 46027.0,
+        "iqr": 0.0,
+        "mad": 0.0,
+        "mean": 5024.571428571428
+      },
+      "n_numeric_parseable": 14,
+      "n_unparseable_nonmissing": 0,
+      "unparseable_examples": [],
+      "iqr_fences": [
+        2026.0,
+        2026.0
+      ],
+      "n_outside_iqr_fence": 2
+    }
+  },
+  "duplicate_groups": [
+    {
+      "key": {
+        "sample_id": "s-001"
+      },
+      "rows": [
+        1,
+        4
+      ],
+      "count": 2
+    },
+    {
+      "key": {
+        "sample_id": "s-002"
+      },
+      "rows": [
+        2,
+        5
+      ],
+      "count": 2
+    }
+  ],
+  "encoding_faults": [
+    {
+      "field": "cd_unit",
+      "faults": {
+        "mojibake 'Î¼g'->'µg'": 1
+      }
+    }
+  ],
+  "warnings": [],
+  "n_duplicate_groups": 2,
+  "n_rows_in_duplicate_groups": 4
+}

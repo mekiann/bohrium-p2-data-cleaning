@@ -1,0 +1,6 @@
+id,conc,conc_unit,note,empty_col
+A1,5.2,mg/L,ok,
+A2,7.1,furlongs,unknown unit,
+,3.3,mg/L,missing key,
+A3,abc,mg/L,not numeric,
+A4,-999,mg/L,sentinel,

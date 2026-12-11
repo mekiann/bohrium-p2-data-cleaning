@@ -1,0 +1,6 @@
+id,conc,conc_unit,note,empty_col,id__missing_class,id__qc,conc__missing_class,conc__qc,empty_col__missing_class
+A1,5.2,mg/L,ok,,,,,,entry_missing
+A2,7.1,furlongs,unknown unit,,,,,UNIT_UNKNOWN,entry_missing
+,3.3,mg/L,missing key,,entry_missing,KEY_MISSING,,,entry_missing
+A3,abc,mg/L,not numeric,,,,,NUMERIC_UNPARSEABLE,entry_missing
+A4,,mg/L,sentinel,,,,invalid_sentinel,,entry_missing

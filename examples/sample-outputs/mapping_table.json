@@ -1,0 +1,40 @@
+{
+  "unit_conversions": [
+    {
+      "field": "cd_value",
+      "from": "μg/L",
+      "to": "mg/L",
+      "factor": 0.001,
+      "dimension": "concentration_mass_volume"
+    },
+    {
+      "field": "pb_mg_l",
+      "from": "g/L",
+      "to": "mg/L",
+      "factor": 1000.0,
+      "dimension": "concentration_mass_volume"
+    },
+    {
+      "field": "cd_value",
+      "from": "g/L",
+      "to": "mg/L",
+      "factor": 1000.0,
+      "dimension": "concentration_mass_volume"
+    }
+  ],
+  "category_maps": {
+    "group": {
+      "control": "Control",
+      "treatment a": "Treatment A",
+      "treatment b": "Treatment B"
+    }
+  },
+  "renames": {},
+  "encoding_repairs": {
+    "mojibake 'Î¼g'->'µg'": 1
+  },
+  "sentinel_classes": {},
+  "date_formats": {
+    "measured_on": "%Y-%m-%d"
+  }
+}

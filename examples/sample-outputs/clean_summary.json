@@ -1,0 +1,52 @@
+{
+  "input": {
+    "path": "examples/sample-input.csv",
+    "bytes": 809,
+    "encoding": "utf-8-sig",
+    "delimiter": ",",
+    "decode_faults": [],
+    "ragged_rows": 0,
+    "n_rows": 14,
+    "n_cols": 8
+  },
+  "rows_in": 14,
+  "rows_out": 12,
+  "rows_quarantined": 2,
+  "row_arithmetic_ok": true,
+  "key_fields": [
+    "sample_id"
+  ],
+  "output_columns": [
+    "sample_id",
+    "group",
+    "pb_mg_l",
+    "cd_value",
+    "cd_unit",
+    "ph",
+    "recovery_pct",
+    "measured_on",
+    "pb_mg_l__missing_class",
+    "pb_mg_l__qc",
+    "pb_mg_l__sd",
+    "cd_value__missing_class",
+    "cd_value__qc",
+    "ph__missing_class",
+    "ph__qc",
+    "recovery_pct__missing_class"
+  ],
+  "change_counts": {
+    "rule:category_map": 1,
+    "rule:date_normalize": 4,
+    "rule:dedup_exact_duplicate": 1,
+    "rule:dedup_key_conflict": 1,
+    "rule:encoding_repair": 1,
+    "rule:missing_classify": 11,
+    "rule:numeric_clean": 20,
+    "rule:numeric_unparseable": 1,
+    "rule:outlier_flag": 3,
+    "rule:text_normalize": 5
+  },
+  "n_change_log_entries": 48,
+  "warnings": [],
+  "imputation_authorized_by_workorder": false
+}

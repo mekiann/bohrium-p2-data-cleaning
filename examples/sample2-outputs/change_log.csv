@@ -1,0 +1,10 @@
+row_id,field,rule,original,cleaned,reason
+1,empty_col,missing_classify,,,"classified entry_missing; left blank, not imputed"
+2,conc,unit_unknown,7.1,7.1,"unknown source unit 'furlongs'; value kept unconverted, flagged"
+2,empty_col,missing_classify,,,"classified entry_missing; left blank, not imputed"
+3,id,missing_classify,,,"classified entry_missing; left blank, not imputed"
+3,empty_col,missing_classify,,,"classified entry_missing; left blank, not imputed"
+4,conc,numeric_unparseable,abc,abc,"not numeric: 'abc'; kept verbatim, flagged, not guessed"
+4,empty_col,missing_classify,,,"classified entry_missing; left blank, not imputed"
+5,conc,missing_classify,-999,,"classified invalid_sentinel; left blank, not imputed"
+5,empty_col,missing_classify,,,"classified entry_missing; left blank, not imputed"

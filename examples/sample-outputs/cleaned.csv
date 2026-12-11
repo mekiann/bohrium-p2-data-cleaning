@@ -1,0 +1,13 @@
+sample_id,group,pb_mg_l,cd_value,cd_unit,ph,recovery_pct,measured_on,pb_mg_l__missing_class,pb_mg_l__qc,pb_mg_l__sd,cd_value__missing_class,cd_value__qc,ph__missing_class,ph__qc,recovery_pct__missing_class
+S-001,Control,0.42,0.012,mg/L,7.1,98.2,2026-01-05,,,,,,,,
+S-002,Control,,,mg/L,7.3,,2026-01-05,not_detected,,,below_detection_limit(<0.05),,,,entry_missing
+S-003,Treatment A,1.2,0.85,mg/L,6.9,101.4,2026-01-06,,,,,,,,
+S-004,Treatment A,0.67,1.1,mg/L,1520,97,2026-01-07,,,,,,,"OUTLIER_FLAG:OUT_OF_PHYSICAL_BOUND[0,14]; UNIT_SUSPECT(x0.001 would be in bounds; not auto-converted, needs unit evidence); IQR_FENCE[6.725,7.725] MAD_z=6802.56",
+S-005,Treatment B,,,mg/L,,95.5,2026-01-07,invalid_sentinel,,,entry_missing,,not_measured,,
+S-006,Treatment B,0,0,mg/L,7,100,2026-01-08,,,,,,,,
+S-007,Treatment A,0.56,0.92,mg/L,7.2,99.1,2026-01-05,,,,,,,,
+S-008,Treatment B,0.87,0.78,mg/L,7.4,98.8,2026-01-05,,,0.04,,,,,
+S-009,Control,0.3-0.5,0.66,mg/L,7.05,97.7,2026-01-09,,RANGE_VALUE,,,,,,
+S-010,Treatment A,42,0.71,mg/L,7.15,96.9,2026-01-09,,"OUTLIER_FLAG:IQR_FENCE[-0.255,1.545] MAD_z=199.65",,,,,,
+S-011,Treatment B,0.51,2300,mg/L,7.25,98,2026-01-10,,,,,"OUTLIER_FLAG:OUT_OF_PHYSICAL_BOUND[0,100]; UNIT_SUSPECT(x0.001 would be in bounds; not auto-converted, needs unit evidence); IQR_FENCE[-0.91875,1.99525] MAD_z=5852.25",,,
+S-012,Control,,,mg/L,7.35,98.4,2026-01-10,not_detected,,,not_measured,,,,
