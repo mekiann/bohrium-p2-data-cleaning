@@ -33,7 +33,9 @@ def main(root="."):
                 problems.append(f"bad JSON {p}: {e}")
         if p.suffix == ".py":
             try:
-                py_compile.compile(str(p), doraise=True)
+                # compile() not py_compile: must not write __pycache__/.pyc
+                # into the text-only submission package
+                compile(p.read_text(encoding="utf-8"), str(p), "exec")
             except Exception as e:  # noqa: BLE001
                 problems.append(f"py compile fail {p}: {e}")
     if len(files) > 50:
