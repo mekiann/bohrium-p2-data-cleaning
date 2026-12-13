@@ -16,6 +16,28 @@ import json
 from pathlib import Path
 
 
+def contract_fields_of(contract):
+    """Field names from any output_contract shape: list of names, list of
+    {name|key|field: ...} dicts, {fields: [...]}, {fields: {...}}, or a
+    plain {field: spec} dict. Unknown shapes yield [] (never invented)."""
+    if isinstance(contract, list):
+        out = []
+        for item in contract:
+            if isinstance(item, str):
+                out.append(item)
+            elif isinstance(item, dict):
+                for k in ("name", "key", "field"):
+                    if isinstance(item.get(k), str):
+                        out.append(item[k]); break
+        return out
+    if isinstance(contract, dict):
+        fields = contract.get("fields", contract)
+        if isinstance(fields, (list, dict)) and fields is not contract:
+            return contract_fields_of(fields)
+        return [str(k) for k in contract.keys()]
+    return []
+
+
 def load(p):
     p = Path(p)
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
@@ -40,12 +62,7 @@ def main():
     contract_fields = []
     if case:
         case_id = case.get("case_id") or case.get("id")
-        contract = case.get("output_contract") or {}
-        if isinstance(contract, dict):
-            contract_fields = list(contract.get("fields", contract).keys()) \
-                if isinstance(contract.get("fields", contract), dict) else []
-        elif isinstance(contract, list):
-            contract_fields = [str(x) for x in contract]
+        contract_fields = contract_fields_of(case.get("output_contract"))
 
     artifacts = {}
     for name in ("cleaned.csv", "quality_report.json", "quality_report.md",
